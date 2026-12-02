@@ -1,0 +1,26 @@
+[
+  {
+    "prompt_length_approx_tokens": 50,
+    "ttft_ms": 18325.06,
+    "tps": 0.434,
+    "eval_count": 12,
+    "prompt_eval_count": 77,
+    "total_duration_ns": 45937360446
+  },
+  {
+    "prompt_length_approx_tokens": 200,
+    "ttft_ms": 6492.7,
+    "tps": 0.442,
+    "eval_count": 12,
+    "prompt_eval_count": 227,
+    "total_duration_ns": 33634270589
+  },
+  {
+    "prompt_length_approx_tokens": 500,
+    "ttft_ms": 11906.09,
+    "tps": 0.438,
+    "eval_count": 12,
+    "prompt_eval_count": 527,
+    "total_duration_ns": 39316452648
+  }
+]

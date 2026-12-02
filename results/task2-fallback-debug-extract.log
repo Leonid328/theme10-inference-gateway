@@ -1,0 +1,5 @@
+    chat-openrouter
+12:10:33 - LiteLLM Router:INFO: core.py:4853 - Falling back to model_group = chat-openrouter
+LiteLLM completion() model= openrouter/free; provider = openrouter
+12:10:34 - LiteLLM Router:INFO: core.py:4589 - litellm.acompletion(model=openrouter/openrouter/free) 200 OK
+12:10:34 - LiteLLM Router:INFO: core.py:5286 - Successful fallback b/w models.
